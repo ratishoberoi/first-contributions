@@ -12,6 +12,7 @@ Helllloo world! From this repo.
 -[Sandeep]
 MICHAL!
 - [Vinay Munde]
+- [Ratish Oberoi] (https://github.com/ratishoberoi)
 - [Koki Oishi]
 - [pprbkt](https://github.com/pprbkt)
 - [Ganesh_Bhargav](https://github.com/Ganeshbhargav)
